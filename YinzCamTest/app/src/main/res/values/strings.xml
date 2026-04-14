@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">YinzCamTest</string>
+    <string name="result_tba">0-0</string>
+    <string name="team_logo">Team Logo</string>
+    <string name="home_location">VS</string>
+    <string name="not_home_location">\@</string>
+    <string name="bye">BYE</string>
+    <string name="base_url">https://yc-app-resources.s3.amazonaws.com/nfl/logos/nfl_%s_light.png</string>
+</resources>
